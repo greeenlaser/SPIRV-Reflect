@@ -1,0 +1,41 @@
+[project]
+name="spirv-reflect"
+version="1-4-363"
+kmake="project.kmake"
+
+[references]
+spv_source="spirv_reflect.c"
+spv_header="spirv_reflect.h"
+
+[windows-sync]
+spv_copy_source=[ "../${spv_source}", "src/${spv_source}", "copy" ]
+spv_copy_header=[ "../${spv_header}", "include/${spv_header}", "copy" ]
+spv_copy_include=[ "../include", "include/include", "copy" ]
+
+[windows-post-build-sync]
+spv_bin_rel=[ "build/temp/release-windows/spirv-reflect.lib", "build/${version}/spirv-reflect.lib", "copy" ]
+spv_bin_deb=[ "build/temp/debug-windows/spirv-reflectd.lib", "build/${version}/spirv-reflectd.lib", "copy" ]
+spv_include=[ "include", "build/${version}/include", "copy" ]
+spv_license=[ "../LICENSE", "build/${version}/LICENSE", "copy" ]
+
+[windows-gnu-sync]
+spv_copy_source=[ "../${spv_source}", "src/${spv_source}", "copy" ]
+spv_copy_header=[ "../${spv_header}", "include/${spv_header}", "copy" ]
+spv_copy_include=[ "../include", "include/include", "copy" ]
+
+[windows-gnu-post-build-sync]
+spv_bin_rel=[ "build/temp/release-windows-gnu/spirv-reflect-gnu.lib", "build/${version}/spirv-reflect-gnu.lib", "copy" ]
+spv_bin_deb=[ "build/temp/debug-windows-gnu/spirv-reflect-gnud.lib", "build/${version}/spirv-reflect-gnud.lib", "copy" ]
+spv_include=[ "include", "build/${version}/include", "copy" ]
+spv_license=[ "../LICENSE", "build/${version}/LICENSE", "copy" ]
+
+[linux-sync]
+spv_copy_source=[ "../${spv_source}", "src/${spv_source}", "copy" ]
+spv_copy_header=[ "../${spv_header}", "include/${spv_header}", "copy" ]
+spv_copy_include=[ "../include", "include/include", "copy" ]
+
+[linux-post-build-sync]
+spv_bin_rel=[ "build/temp/release-linux/libspirv-reflect.a", "build/${version}/libspirv-reflect.a", "copy" ]
+spv_bin_deb=[ "build/temp/debug-linux/libspirv-reflectd.a", "build/${version}/libspirv-reflectd.a", "copy" ]
+spv_include=[ "include", "build/${version}/include", "copy" ]
+spv_license=[ "../LICENSE", "build/${version}/LICENSE", "copy" ]
