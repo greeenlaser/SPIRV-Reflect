@@ -18,17 +18,6 @@ spv_bin_deb=[ "build/temp/debug-windows/spirv-reflectd.lib", "build/${version}/s
 spv_include=[ "include", "build/${version}/include", "copy" ]
 spv_license=[ "../LICENSE", "build/${version}/LICENSE", "copy" ]
 
-[windows-gnu-sync]
-spv_copy_source=[ "../${spv_source}", "src/${spv_source}", "copy" ]
-spv_copy_header=[ "../${spv_header}", "include/${spv_header}", "copy" ]
-spv_copy_include=[ "../include", "include/include", "copy" ]
-
-[windows-gnu-post-build-sync]
-spv_bin_rel=[ "build/temp/release-windows-gnu/spirv-reflect-gnu.lib", "build/${version}/spirv-reflect-gnu.lib", "copy" ]
-spv_bin_deb=[ "build/temp/debug-windows-gnu/spirv-reflect-gnud.lib", "build/${version}/spirv-reflect-gnud.lib", "copy" ]
-spv_include=[ "include", "build/${version}/include", "copy" ]
-spv_license=[ "../LICENSE", "build/${version}/LICENSE", "copy" ]
-
 [linux-sync]
 spv_copy_source=[ "../${spv_source}", "src/${spv_source}", "copy" ]
 spv_copy_header=[ "../${spv_header}", "include/${spv_header}", "copy" ]
